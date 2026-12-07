@@ -19,7 +19,7 @@
     "status": "official",
     "source": "https://qipconference.org/2027/",
     "note": "23:59 AoE",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-12-07"
   },
   {
     "name": "QIP",
@@ -30,7 +30,7 @@
     "status": "official",
     "source": "https://qipconference.org/2027/call/",
     "note": "",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-12-07"
   },
   {
     "name": "QIP",
@@ -41,7 +41,18 @@
     "status": "official",
     "source": "https://qipconference.org/2027/",
     "note": "23:59 AoE",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "QCrypt",
+    "edition": "2027",
+    "fullName": "Quantum Cryptography",
+    "type": "Abstract submission",
+    "deadline": "2026-11-24",
+    "status": "official",
+    "source": "https://pqcrypto2027.ca",
+    "note": "",
+    "lastChecked": "2026-12-07"
   },
   {
     "name": "QIP",
@@ -52,7 +63,7 @@
     "status": "official",
     "source": "https://qipconference.org/2027/",
     "note": "",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-12-07"
   },
   {
     "name": "QIP",
@@ -63,7 +74,40 @@
     "status": "directory",
     "source": "https://uwaterloo.ca/institute-for-quantum-computing/outreach/useqip",
     "note": "via quantum.technology/conf",
-    "lastChecked": "2026-11-30"
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "QCrypt",
+    "edition": "2027",
+    "fullName": "Quantum Cryptography",
+    "type": "Technical paper",
+    "deadline": "2027-01-18",
+    "status": "official",
+    "source": "https://pqcrypto2027.ca",
+    "note": "",
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "QPL",
+    "edition": "2027",
+    "fullName": "Quantum Physics and Logic",
+    "type": "Abstract submission",
+    "deadline": "2027-02-12",
+    "status": "official",
+    "source": "https://qplconference.org",
+    "note": "",
+    "lastChecked": "2026-12-07"
+  },
+  {
+    "name": "QPL",
+    "edition": "2027",
+    "fullName": "Quantum Physics and Logic",
+    "type": "Technical paper",
+    "deadline": "2027-02-19",
+    "status": "official",
+    "source": "https://qplconference.org",
+    "note": "",
+    "lastChecked": "2026-12-07"
   },
   {
     "name": "QIP",
@@ -71,7 +115,7 @@
     "fullName": "Quantum Information Processing",
     "type": "Technical paper",
     "deadline": "2027-02-26",
-    "status": "official",
+    "status": "official (da verificare)",
     "source": "https://qipconference.org/2027/",
     "note": "",
     "lastChecked": "2026-11-30"
